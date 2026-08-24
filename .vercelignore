@@ -1,0 +1,4 @@
+*.md
+.vscode
+.git
+.DS_Store
